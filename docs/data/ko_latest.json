@@ -1,11 +1,11 @@
 {
- "ts": "2026-12-01T10:38:35.608Z",
+ "ts": "2026-12-02T08:43:43.484Z",
  "bySource": {
   "gamesatis": {},
   "oyunfor": {
    "Zero": {
-    "buy": 170,
-    "sell": 190,
+    "buy": 180,
+    "sell": 205,
     "buyVia": "korehberi"
    },
    "Dryads": {
@@ -14,18 +14,19 @@
     "buyVia": "korehberi"
    },
    "Destan": {
-    "buy": 320,
+    "buy": 310,
     "sell": 360,
     "buyVia": "korehberi"
    },
    "Oreads": {
-    "buy": 285,
-    "sell": 310,
+    "buy": 280,
+    "sell": 300,
     "buyVia": "korehberi"
    },
    "Zion": {
-    "buy": null,
-    "sell": 560
+    "buy": 530,
+    "sell": 560,
+    "buyVia": "korehberi"
    },
    "Agartha": {
     "buy": null,
@@ -42,24 +43,24 @@
   },
   "bursagb": {
    "Zero": {
-    "buy": 146.3,
-    "sell": 195.7
+    "buy": 142.43,
+    "sell": 206
    },
    "Destan": {
     "buy": 273.8,
-    "sell": 370.8
+    "sell": 375.95
    },
    "Oreads": {
     "buy": 237.7,
     "sell": 319.27
    },
    "Minark": {
-    "buy": 165,
-    "sell": 224.4
+    "buy": 168.75,
+    "sell": 229.5
    },
    "Dryads": {
-    "buy": 161.3,
-    "sell": 234.6
+    "buy": 161.25,
+    "sell": 216.24
    }
   },
   "bynogame": {
@@ -144,7 +145,7 @@
   },
   "gamesatis": {
    "ok": false,
-   "ts": "2026-12-01T10:38:35.608Z",
+   "ts": "2026-12-02T08:43:43.484Z",
    "n": 0
   },
   "kopazar": {
@@ -155,17 +156,17 @@
   },
   "oyunfor": {
    "ok": true,
-   "ts": "2026-12-01T10:38:35.608Z",
+   "ts": "2026-12-02T08:43:43.484Z",
    "n": 8
   },
   "bursagb": {
    "ok": true,
-   "ts": "2026-12-01T10:38:35.608Z",
+   "ts": "2026-12-02T08:43:43.484Z",
    "via": "korehberi"
   },
   "korehberi": {
    "ok": true,
-   "ts": "2026-12-01T10:38:35.608Z",
+   "ts": "2026-12-02T08:43:43.484Z",
    "sellers": [
     "kopazar",
     "bursagb",

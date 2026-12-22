@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-22T11:18:38.674Z",
+ "ts": "2026-12-22T19:07:03.787Z",
  "servers": {
   "Zero": {
    "bestBuy": {
@@ -12,9 +12,9 @@
    },
    "spreadPct": -60.65,
    "current": 180,
-   "change1h": -2.7,
-   "change24h": 0,
-   "change7d": 5.88,
+   "change1h": 0,
+   "change24h": -2.7,
+   "change7d": 0,
    "change30d": -16.67,
    "min7d": 170,
    "max7d": 190,
@@ -22,10 +22,6 @@
    "max30d": 216,
    "positionIn30d": 0.294,
    "sparkline7d": [
-    [
-     "2026-12-15T16:38Z",
-     180
-    ],
     [
      "2026-12-16T07:57Z",
      185
@@ -133,17 +129,21 @@
     [
      "2026-12-22T11:18Z",
      180
+    ],
+    [
+     "2026-12-22T19:06Z",
+     180
     ]
    ],
-   "volatility7d": 2.3,
-   "dataDays": 86.1,
-   "points": 869,
+   "volatility7d": 2.23,
+   "dataDays": 86.4,
+   "points": 870,
    "signal": {
     "trend": "flat",
     "stance": "hold",
     "confidence": "high",
-    "reasonTR": "24s 0.0%, 7g +5.9% → yatay, 30g aralığında %29; bekle (yeterli veri, 86.1 gün)",
-    "reasonEN": "24h 0.0%, 7d +5.9% → flat, at 29% of 30d range; hold (high confidence, 86.1d of data)"
+    "reasonTR": "24s -2.7%, 7g 0.0% → yatay, 30g aralığında %29; bekle (yeterli veri, 86.4 gün)",
+    "reasonEN": "24h -2.7%, 7d 0.0% → flat, at 29% of 30d range; hold (high confidence, 86.4d of data)"
    }
   },
   "Felis": {
@@ -168,14 +168,14 @@
    "positionIn30d": 0,
    "sparkline7d": [],
    "volatility7d": null,
-   "dataDays": 86.1,
+   "dataDays": 86.4,
    "points": 805,
    "signal": {
     "trend": "flat",
     "stance": "buy",
     "confidence": "high",
-    "reasonTR": "24s 0.0%, 7g 0.0% → yatay, 30g aralığında %0; al/bekle-tut (dibe yakın) (yeterli veri, 86.1 gün)",
-    "reasonEN": "24h 0.0%, 7d 0.0% → flat, at 0% of 30d range; buy/hold (near 30d low) (high confidence, 86.1d of data)"
+    "reasonTR": "24s 0.0%, 7g 0.0% → yatay, 30g aralığında %0; al/bekle-tut (dibe yakın) (yeterli veri, 86.4 gün)",
+    "reasonEN": "24h 0.0%, 7d 0.0% → flat, at 0% of 30d range; buy/hold (near 30d low) (high confidence, 86.4d of data)"
    }
   },
   "Pandora": {
@@ -200,14 +200,14 @@
    "positionIn30d": 0,
    "sparkline7d": [],
    "volatility7d": null,
-   "dataDays": 86.1,
+   "dataDays": 86.4,
    "points": 805,
    "signal": {
     "trend": "flat",
     "stance": "buy",
     "confidence": "high",
-    "reasonTR": "24s 0.0%, 7g 0.0% → yatay, 30g aralığında %0; al/bekle-tut (dibe yakın) (yeterli veri, 86.1 gün)",
-    "reasonEN": "24h 0.0%, 7d 0.0% → flat, at 0% of 30d range; buy/hold (near 30d low) (high confidence, 86.1d of data)"
+    "reasonTR": "24s 0.0%, 7g 0.0% → yatay, 30g aralığında %0; al/bekle-tut (dibe yakın) (yeterli veri, 86.4 gün)",
+    "reasonEN": "24h 0.0%, 7d 0.0% → flat, at 0% of 30d range; buy/hold (near 30d low) (high confidence, 86.4d of data)"
    }
   },
   "Agartha": {
@@ -232,14 +232,14 @@
    "positionIn30d": 0,
    "sparkline7d": [],
    "volatility7d": null,
-   "dataDays": 86.1,
+   "dataDays": 86.4,
    "points": 805,
    "signal": {
     "trend": "flat",
     "stance": "buy",
     "confidence": "high",
-    "reasonTR": "24s 0.0%, 7g 0.0% → yatay, 30g aralığında %0; al/bekle-tut (dibe yakın) (yeterli veri, 86.1 gün)",
-    "reasonEN": "24h 0.0%, 7d 0.0% → flat, at 0% of 30d range; buy/hold (near 30d low) (high confidence, 86.1d of data)"
+    "reasonTR": "24s 0.0%, 7g 0.0% → yatay, 30g aralığında %0; al/bekle-tut (dibe yakın) (yeterli veri, 86.4 gün)",
+    "reasonEN": "24h 0.0%, 7d 0.0% → flat, at 0% of 30d range; buy/hold (near 30d low) (high confidence, 86.4d of data)"
    }
   },
   "Dryads": {
@@ -248,14 +248,14 @@
     "price": 310
    },
    "bestSell": {
-    "src": "oyunfor",
-    "price": 225
+    "src": "bursagb",
+    "price": 224.4
    },
-   "spreadPct": -27.42,
+   "spreadPct": -27.61,
    "current": 205,
    "change1h": 0,
-   "change24h": 2.5,
-   "change7d": 7.89,
+   "change24h": 0,
+   "change7d": 5.13,
    "change30d": -7.03,
    "min7d": 195,
    "max7d": 205,
@@ -263,10 +263,6 @@
    "max30d": 220.5,
    "positionIn30d": 0.617,
    "sparkline7d": [
-    [
-     "2026-12-15T16:38Z",
-     195
-    ],
     [
      "2026-12-16T07:57Z",
      195
@@ -374,17 +370,21 @@
     [
      "2026-12-22T11:18Z",
      205
+    ],
+    [
+     "2026-12-22T19:06Z",
+     205
     ]
    ],
    "volatility7d": 0.96,
-   "dataDays": 86.1,
-   "points": 869,
+   "dataDays": 86.4,
+   "points": 870,
    "signal": {
-    "trend": "up",
+    "trend": "flat",
     "stance": "hold",
     "confidence": "high",
-    "reasonTR": "24s +2.5%, 7g +7.9% → yükseliş, 30g aralığında %62; bekle (yeterli veri, 86.1 gün)",
-    "reasonEN": "24h +2.5%, 7d +7.9% → up, at 62% of 30d range; hold (high confidence, 86.1d of data)"
+    "reasonTR": "24s 0.0%, 7g +5.1% → yatay, 30g aralığında %62; bekle (yeterli veri, 86.4 gün)",
+    "reasonEN": "24h 0.0%, 7d +5.1% → flat, at 62% of 30d range; hold (high confidence, 86.4d of data)"
    }
   },
   "Destan": {
@@ -397,21 +397,17 @@
     "price": 355
    },
    "spreadPct": -12.35,
-   "current": 330,
-   "change1h": 0,
-   "change24h": 1.54,
+   "current": 335,
+   "change1h": 1.52,
+   "change24h": 1.52,
    "change7d": 0,
-   "change30d": -10.81,
+   "change30d": -8.22,
    "min7d": 315,
    "max7d": 340,
    "min30d": 300,
-   "max30d": 365,
-   "positionIn30d": 0.462,
+   "max30d": 360,
+   "positionIn30d": 0.583,
    "sparkline7d": [
-    [
-     "2026-12-15T16:38Z",
-     335
-    ],
     [
      "2026-12-16T07:57Z",
      340
@@ -519,17 +515,21 @@
     [
      "2026-12-22T11:18Z",
      330
+    ],
+    [
+     "2026-12-22T19:06Z",
+     335
     ]
    ],
    "volatility7d": 1.5,
-   "dataDays": 86.1,
-   "points": 869,
+   "dataDays": 86.4,
+   "points": 870,
    "signal": {
     "trend": "flat",
     "stance": "hold",
     "confidence": "high",
-    "reasonTR": "24s +1.5%, 7g 0.0% → yatay, 30g aralığında %46; bekle (yeterli veri, 86.1 gün)",
-    "reasonEN": "24h +1.5%, 7d 0.0% → flat, at 46% of 30d range; hold (high confidence, 86.1d of data)"
+    "reasonTR": "24s +1.5%, 7g 0.0% → yatay, 30g aralığında %58; bekle (yeterli veri, 86.4 gün)",
+    "reasonEN": "24h +1.5%, 7d 0.0% → flat, at 58% of 30d range; hold (high confidence, 86.4d of data)"
    }
   },
   "Minark": {
@@ -554,10 +554,6 @@
    "positionIn30d": 0.081,
    "sparkline7d": [
     [
-     "2026-12-15T16:38Z",
-     168.75
-    ],
-    [
      "2026-12-16T07:57Z",
      168.75
     ],
@@ -664,17 +660,21 @@
     [
      "2026-12-22T11:18Z",
      168.75
+    ],
+    [
+     "2026-12-22T19:06Z",
+     168.75
     ]
    ],
    "volatility7d": 0,
-   "dataDays": 86.1,
-   "points": 869,
+   "dataDays": 86.4,
+   "points": 870,
    "signal": {
     "trend": "flat",
     "stance": "buy",
     "confidence": "high",
-    "reasonTR": "24s 0.0%, 7g 0.0% → yatay, 30g aralığında %8; al/bekle-tut (dibe yakın) (yeterli veri, 86.1 gün)",
-    "reasonEN": "24h 0.0%, 7d 0.0% → flat, at 8% of 30d range; buy/hold (near 30d low) (high confidence, 86.1d of data)"
+    "reasonTR": "24s 0.0%, 7g 0.0% → yatay, 30g aralığında %8; al/bekle-tut (dibe yakın) (yeterli veri, 86.4 gün)",
+    "reasonEN": "24h 0.0%, 7d 0.0% → flat, at 8% of 30d range; buy/hold (near 30d low) (high confidence, 86.4d of data)"
    }
   },
   "Oreads": {
@@ -689,20 +689,16 @@
    "spreadPct": -1.49,
    "current": 310,
    "change1h": 0,
-   "change24h": 3.33,
-   "change7d": 6.9,
-   "change30d": 6.9,
-   "min7d": 295,
+   "change24h": 0,
+   "change7d": 5.08,
+   "change30d": 11.15,
+   "min7d": 300,
    "max7d": 310,
    "min30d": 275,
    "max30d": 310,
    "positionIn30d": 1,
    "sparkline7d": [
     [
-     "2026-12-15T16:38Z",
-     295
-    ],
-    [
      "2026-12-16T07:57Z",
      300
     ],
@@ -809,44 +805,44 @@
     [
      "2026-12-22T11:18Z",
      310
+    ],
+    [
+     "2026-12-22T19:06Z",
+     310
     ]
    ],
-   "volatility7d": 1.31,
-   "dataDays": 86.1,
-   "points": 869,
+   "volatility7d": 1.28,
+   "dataDays": 86.4,
+   "points": 870,
    "signal": {
-    "trend": "up",
-    "stance": "hold",
+    "trend": "flat",
+    "stance": "sell",
     "confidence": "high",
-    "reasonTR": "24s +3.3%, 7g +6.9% → yükseliş, 30g aralığında %100; bekle (yeterli veri, 86.1 gün)",
-    "reasonEN": "24h +3.3%, 7d +6.9% → up, at 100% of 30d range; hold (high confidence, 86.1d of data)"
+    "reasonTR": "24s 0.0%, 7g +5.1% → yatay, 30g aralığında %100; sat (zirveye yakın) (yeterli veri, 86.4 gün)",
+    "reasonEN": "24h 0.0%, 7d +5.1% → flat, at 100% of 30d range; sell (near 30d high) (high confidence, 86.4d of data)"
    }
   },
   "Zion": {
    "bestBuy": {
     "src": "oyunfor",
-    "price": 460
+    "price": 470
    },
    "bestSell": {
     "src": "oyunfor",
-    "price": 545
+    "price": 550
    },
-   "spreadPct": 18.48,
-   "current": 460,
-   "change1h": 0,
-   "change24h": 0,
-   "change7d": -6.12,
-   "change30d": -24.59,
+   "spreadPct": 17.02,
+   "current": 470,
+   "change1h": 2.17,
+   "change24h": 2.17,
+   "change7d": 0,
+   "change30d": -22.95,
    "min7d": 420,
    "max7d": 470,
    "min30d": 420,
    "max30d": 540,
-   "positionIn30d": 0.333,
+   "positionIn30d": 0.417,
    "sparkline7d": [
-    [
-     "2026-12-15T16:38Z",
-     470
-    ],
     [
      "2026-12-16T07:57Z",
      470
@@ -954,17 +950,21 @@
     [
      "2026-12-22T11:18Z",
      460
+    ],
+    [
+     "2026-12-22T19:06Z",
+     470
     ]
    ],
-   "volatility7d": 2.8,
-   "dataDays": 86.1,
-   "points": 54,
+   "volatility7d": 2.83,
+   "dataDays": 86.4,
+   "points": 55,
    "signal": {
     "trend": "flat",
     "stance": "hold",
     "confidence": "high",
-    "reasonTR": "24s 0.0%, 7g -6.1% → yatay, 30g aralığında %33; bekle (yeterli veri, 86.1 gün)",
-    "reasonEN": "24h 0.0%, 7d -6.1% → flat, at 33% of 30d range; hold (high confidence, 86.1d of data)"
+    "reasonTR": "24s +2.2%, 7g 0.0% → yatay, 30g aralığında %42; bekle (yeterli veri, 86.4 gün)",
+    "reasonEN": "24h +2.2%, 7d 0.0% → flat, at 42% of 30d range; hold (high confidence, 86.4d of data)"
    }
   }
  }

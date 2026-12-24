@@ -1,10 +1,11 @@
 {
- "ts": "2026-12-23T19:53:00.078Z",
+ "ts": "2026-12-24T00:08:55.647Z",
  "bySource": {
+  "gamesatis": {},
   "oyunfor": {
    "Zero": {
     "buy": 185,
-    "sell": 210,
+    "sell": 215,
     "buyVia": "korehberi"
    },
    "Dryads": {
@@ -14,12 +15,12 @@
    },
    "Destan": {
     "buy": 325,
-    "sell": 350,
+    "sell": 355,
     "buyVia": "korehberi"
    },
    "Oreads": {
     "buy": 310,
-    "sell": 325,
+    "sell": 330,
     "buyVia": "korehberi"
    },
    "Zion": {
@@ -43,11 +44,11 @@
   "bursagb": {
    "Zero": {
     "buy": 153.75,
-    "sell": 221.45
+    "sell": 216.3
    },
    "Destan": {
     "buy": 258.75,
-    "sell": 365.65
+    "sell": 360.5
    },
    "Oreads": {
     "buy": 247.5,
@@ -96,7 +97,6 @@
     "sell": 340.99
    }
   },
-  "gamesatis": {},
   "kopazar": {
    "Zero": {
     "buy": 280,
@@ -145,9 +145,8 @@
   },
   "gamesatis": {
    "ok": false,
-   "ts": "2026-12-23T13:32:42.246Z",
-   "error": "HTTP 403 https://www.gamesatis.com/knight-online-goldbar",
-   "stale": true
+   "ts": "2026-12-24T00:08:55.647Z",
+   "n": 0
   },
   "kopazar": {
    "ok": false,
@@ -157,17 +156,17 @@
   },
   "oyunfor": {
    "ok": true,
-   "ts": "2026-12-23T19:53:00.078Z",
+   "ts": "2026-12-24T00:08:55.647Z",
    "n": 8
   },
   "bursagb": {
    "ok": true,
-   "ts": "2026-12-23T19:53:00.078Z",
+   "ts": "2026-12-24T00:08:55.647Z",
    "via": "korehberi"
   },
   "korehberi": {
    "ok": true,
-   "ts": "2026-12-23T19:53:00.078Z",
+   "ts": "2026-12-24T00:08:55.647Z",
    "sellers": [
     "kopazar",
     "bursagb",

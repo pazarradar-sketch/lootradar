@@ -1,8 +1,11 @@
 {
- "ts": "2026-12-30T19:21:58.675Z",
- "usdtry": 51.726013,
+ "ts": "2026-12-31T00:57:59.123Z",
+ "usdtry": 51.743979,
  "source": "open.er-api.com",
- "tcmb": null,
- "usdeur": 0.938888,
- "updated": "Wed, 30 Dec 2026 00:02:32 +0000"
+ "tcmb": {
+  "buying": 51.608,
+  "selling": 51.701
+ },
+ "usdeur": 0.943107,
+ "updated": "Thu, 31 Dec 2026 00:02:31 +0000"
 }
